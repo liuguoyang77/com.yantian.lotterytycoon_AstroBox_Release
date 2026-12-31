@@ -1,0 +1,192 @@
+{
+  "item": {
+    "id": "com.yantian.lotterytycoon",
+    "restype": "quick_app",
+    "name": "彩票大亨免费版",
+    "description": "模拟经营刮彩票：10 级彩票（刮刮乐 → 双色球 → 大乐透 → … → 创世彩）、18 级运气、刮刮乐、打工与答题赚钱、10 种资产挂机收益、三条天赋路线、成就与轮回，以及福利中心（每日签到、幸运转盘、彩票图鉴、追号倍投、神秘商人、每日挑战、九宫刮奖、称号）。纯本地模拟，不涉及真实购彩或支付，不联网、无广告、无内购。启动时显示可选的加群提示，可直接跳过继续游戏，不影响任何功能；输入提示码仅用于关闭后续提醒。",
+    "preview": [
+      "preview1.png",
+      "preview2.png",
+      "preview3.png",
+      "preview4.png",
+      "preview5.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "yantian",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.1.7",
+      "versionCode": 10,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.7",
+          "content": "《彩票大亨免费版》V1.1.7 更新：\n1. 免费完整版，纯本地模拟经营，不联网、无广告、无内购\n2. 启动时显示可选的加群提示，可直接跳过正常游玩；输入提示码仅用于关闭后续提醒\n3. 13 款机型通用单包"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
